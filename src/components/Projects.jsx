@@ -34,10 +34,10 @@ function Projects() {
     },
     {
       id: 6,
-      title: "AI-Enhanced Honeypot Intrusion Detection System",
-      description: "A honeypot-based security system that captures suspicious login attempts and records attack activity, with a monitoring dashboard and AI-assisted anomaly detection.",
-      tags: ["Security", "Honeypot", "AI", "2026"],
-      link: "https://incident-response-production-45d9be73.up.railway.app/"
+      title: "Honeypot Intrusion Detection System",
+      description: "A honeypot-based security system that captures suspicious login attempts and records attack activity, with a monitoring dashboard for security logs and threat indicators.",
+      tags: ["Security", "Honeypot", "Monitoring", "2026"],
+      link: "https://web-production-d34ea39e.up.railway.app/"
     },
     {
       id: 7,
