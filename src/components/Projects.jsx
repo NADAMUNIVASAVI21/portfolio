@@ -31,6 +31,20 @@ function Projects() {
       title: "Python Compiler",
       description: "A python compiler built using html, css and javascript.",
       tags: ["HTML", "CSS", "JavaScript", "Python", "2025"]
+    },
+    {
+      id: 6,
+      title: "Honeypot Deception System",
+      description: "A deception-based security system that lures attackers into decoy services to capture and analyze malicious activity.",
+      tags: ["Security", "Honeypot", "Deployment", "2025"],
+      link: "https://incident-response-production-45d9be73.up.railway.app/"
+    },
+    {
+      id: 7,
+      title: "Incident Response Automation System",
+      description: "An automated incident response platform that detects security events and streamlines triage and response workflows.",
+      tags: ["Security", "Automation", "Incident Response", "2025"],
+      link: "https://incident-response-production-45d9be73.up.railway.app/"
     }
   ];
 
@@ -52,6 +66,16 @@ function Projects() {
                     <span key={index} className="project-tag">{tag}</span>
                   ))}
                 </div>
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="certificate-link"
+                  >
+                    View Live Project →
+                  </a>
+                )}
               </div>
             </div>
           ))}
