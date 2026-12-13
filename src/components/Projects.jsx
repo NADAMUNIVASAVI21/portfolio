@@ -34,16 +34,16 @@ function Projects() {
     },
     {
       id: 6,
-      title: "Honeypot Deception System",
-      description: "A deception-based security system that lures attackers into decoy services to capture and analyze malicious activity.",
-      tags: ["Security", "Honeypot", "Deployment", "2025"],
+      title: "AI-Enhanced Honeypot Intrusion Detection System",
+      description: "A honeypot-based security system that captures suspicious login attempts and records attack activity, with a monitoring dashboard and AI-assisted anomaly detection.",
+      tags: ["Security", "Honeypot", "AI", "2026"],
       link: "https://incident-response-production-45d9be73.up.railway.app/"
     },
     {
       id: 7,
       title: "Incident Response Automation System",
-      description: "An automated incident response platform that detects security events and streamlines triage and response workflows.",
-      tags: ["Security", "Automation", "Incident Response", "2025"],
+      description: "Detects repeated login failures, flags suspicious activity and automates incident reporting, using Raspberry Pi and Arduino alerts with a MERN dashboard.",
+      tags: ["Security", "MERN", "IoT", "2026"],
       link: "https://incident-response-production-45d9be73.up.railway.app/"
     }
   ];
