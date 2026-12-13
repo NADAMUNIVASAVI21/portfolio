@@ -731,3 +731,14 @@ footer a:hover {
   transform: translateY(-3px);
   box-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
 }
+
+/* === ACHIEVEMENTS === */
+.achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #ccc;
+}
