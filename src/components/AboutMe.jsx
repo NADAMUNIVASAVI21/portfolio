@@ -65,7 +65,7 @@ function AboutMe() {
           <h3>Achievements</h3>
           <ul className="achievements-list">
   <li>
-              <strong>NAT Q5</strong> — National Aptitude Test, Q5 qualified
+              <strong>NAT Q5</strong> — Nihongo Achievement Test (NAT-TEST), Level Q5
               <br />
               <a href="/q5.pdf" target="_blank" rel="noopener noreferrer" className="certificate-link">
                 View Certificate →
