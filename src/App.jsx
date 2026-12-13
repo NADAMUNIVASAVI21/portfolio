@@ -11,11 +11,11 @@ function Home() {
     <section className="hero">
       <div className="hero-content">
         <div className="star star-left"></div>
-        <h1>ASPIRING<br/>FULL STACK<br/>DEVELOPER</h1>
+        <h1>SOFTWARE<br/>DEVELOPER &<br/>CYBER ENTHUSIAST</h1>
         <p className="subtitle">
           Hello! I'm <strong>Nadamuni Vasavi</strong>, a Computer Science Engineering student
           at KL University passionate about building impactful web applications and exploring
-          cloud & DevOps technologies.
+          cloud, DevOps & cybersecurity technologies.
         </p>
         <div className="star star-right"></div>
       </div>
