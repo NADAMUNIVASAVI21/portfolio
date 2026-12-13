@@ -60,6 +60,39 @@ function AboutMe() {
           </div>
         </div>
 
+        {/* 🏆 Achievements Card */}
+        <div className="leadership-card glass-card">
+          <h3>Achievements</h3>
+          <ul className="achievements-list">
+  <li>
+              <strong>NAT Q5</strong> — National Aptitude Test, Q5 qualified
+              <br />
+              <a href="/q5.pdf" target="_blank" rel="noopener noreferrer" className="certificate-link">
+                View Certificate →
+              </a>
+            </li>
+              <li>
+              <strong>JLPT N4</strong> — Japanese Language Proficiency Test, Level N4
+              <br />
+              <a href="/n4.pdf" target="_blank" rel="noopener noreferrer" className="certificate-link">
+                View Certificate →
+              </a>
+            </li>
+              <li>
+              <strong>MongoDB Associate Developer</strong> — MongoDB Associate Developer Badge
+              <br />
+              <a href="/MongoDBAssociateDeveloper_Badge20260905-21-vejitr.pdf" target="_blank" rel="noopener noreferrer" className="certificate-link">
+                View Certificate →
+              </a>
+            </li>
+          </ul>
+          <div className="leadership-tags">
+            <span className="skill-tag">NAT Q5</span>
+            <span className="skill-tag">JLPT N4</span>
+            <span className="skill-tag">MongoDB Associate Developer</span>
+          </div>
+        </div>
+
         {/* 🧭 Club Journey Flowchart */}
         <div className="journey-section">
   <h3>My Journey in MEGHA Club</h3>
